@@ -47,11 +47,11 @@ The previous published revision is `32d4197`; this change can be reverted normal
 ## Projects section (December 2, 2026)
 
 A new **Projects** section sits between *Selected work* and *Experience & education*. Its first entry is the OrcaHand
-project ([George121380/orca-hand-sim2real](https://github.com/George121380/orca-hand-sim2real)): a 17-DoF ORCA Hand
-that Peiqi built, adapted to Feetech servos, and trained in simulation for real-hand cube reorientation. The entry is kept
-short on request: the title and the one-sentence description were written by the user. "Under $300" is the
-user's figure; the repository's bill of materials lists about CNY 2,230 of bought parts, including the bench power supply. The preview uses the existing silent-loop pattern; its source is recorded in
-`design-notes/media-provenance.md`. CSS and JavaScript URLs move to `?v=projects-1`.
+project ([George121380/orca-hand-sim2real](https://github.com/George121380/orca-hand-sim2real)). The hand design is the
+open-source ORCA Hand and its Feetech servo version already existed; Peiqi built the hand, brought it up, and did the
+calibration, system identification and sim-to-real RL. The entry is worded to say exactly that, without claiming the
+design. The preview uses the existing silent-loop pattern; its source is recorded in `design-notes/media-provenance.md`.
+CSS and JavaScript URLs move to `?v=projects-1`.
 
 ## Review and rollback
 
