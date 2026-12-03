@@ -49,8 +49,8 @@ The previous published revision is `32d4197`; this change can be reverted normal
 A new **Projects** section sits between *Selected work* and *Experience & education*. Its first entry is the OrcaHand
 project ([George121380/orca-hand-sim2real](https://github.com/George121380/orca-hand-sim2real)): a 17-DoF ORCA Hand
 that Peiqi built, adapted to Feetech servos, and trained in simulation for real-hand cube reorientation. The entry is kept
-short on request: one solo-project line and a two-sentence description covering the build, calibration, system ID,
-simulation-only training and the real-hand result. The preview uses the existing silent-loop pattern; its source is recorded in
+short on request: a personal-project line and a two-sentence description, chosen by the user, that names every
+layer of the stack (hardware, calibration, system ID, RL, perception) and the real-hand result. The preview uses the existing silent-loop pattern; its source is recorded in
 `design-notes/media-provenance.md`. CSS and JavaScript URLs move to `?v=projects-1`.
 
 ## Review and rollback
