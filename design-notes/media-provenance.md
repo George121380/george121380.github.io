@@ -59,3 +59,15 @@ Only spatial crops, resizing, straight cuts, GIF palette conversion, and removal
 - Created with the built-in image generation tool. Exact prompt: `design-notes/bidex-illustration-prompt.txt`.
 - Full image: `images/my_papers/bidex-method-illustration.png` (1448 × 1086). Web preview: `images/my_papers/bidex-method-preview.webp` (840 × 630).
 - Original BiDexAffordance images are preserved. LEAP and MO-DDN artwork is unchanged.
+
+## OrcaHand cube reorientation loop
+
+`videos/orcahand-preview.mp4`: 640 × 360, 20 fps (the recording's own rate), 27.5 s, 1,689,139 bytes, H.264 CRF 25,
+slow preset, Main profile, level 3.1, `yuv420p`, no audio, `+faststart`, metadata removed. Inline poster:
+`images/my_papers/orcahand-inline-poster.webp` (480 × 270, WebP quality 76, first frame), embedded in `index.html`.
+
+Source: the overlay video of real-hand run `live-20261202-122439` (8 random goals in a row within 65 s), seconds
+40.5–68.0, which covers goals 4 to 8. Only the right half (camera 6) is used. The run counter and error caption, drawn
+on the left half by the overlay renderer, are copied unchanged into the top-left corner, and an "x1" badge marks the
+bottom-left corner. Real time: no speed-up and no cuts. The coloured cube faces and the goal inset are the renderer's
+tracking overlay. The same clip, both views, is the top video of the OrcaHand repository (`docs/media/cube_hero.webp`).

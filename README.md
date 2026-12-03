@@ -44,6 +44,15 @@ The supplied screenshots `Downloads/IMG_7725.JPG` (rank #1, average score 30.74 
 
 The previous published revision is `32d4197`; this change can be reverted normally without resetting shared history.
 
+## Projects section (December 2, 2026)
+
+A new **Projects** section sits between *Selected work* and *Experience & education*. Its first entry is the OrcaHand
+project ([George121380/orca-hand-sim2real](https://github.com/George121380/orca-hand-sim2real)): a 17-DoF ORCA Hand
+that Peiqi built, adapted to Feetech servos, and trained in simulation for real-hand cube reorientation. The wording of
+the contribution follows the user's request to emphasise building the hand from scratch and the full sim-to-real
+training and deployment pipeline. The preview uses the existing silent-loop pattern; its source is recorded in
+`design-notes/media-provenance.md`. CSS and JavaScript URLs move to `?v=projects-1`.
+
 ## Review and rollback
 
 The adjacent `homepage-design-review-20261103` directory contains a review page, the original HTML/CSS, the first design draft, and `academic-v2` through `academic-v5` snapshots of preceding academic designs. It is separate from website deployment files. To reopen it:

@@ -70,7 +70,7 @@ a.paper-visual { cursor: pointer; }
 .paper-links a { display: inline-flex; align-items: center; min-height: 32px; }
 .paper-links > span { color: #a0a5ad; }
 .paper-links .equal-contribution { font-size: 12.5px; color: var(--muted); margin-left: auto; }
-#experience { margin-top: 34px; }
+#projects, #experience { margin-top: 34px; }
 .experience-list { padding-top: 10px; }
 .experience-row { display: grid; grid-template-columns: 88px minmax(0, 1fr); gap: 27px; align-items: center; padding: 21px 0; }
 .institution-logo { display: flex; justify-content: center; align-items: center; padding: 0 4px; }
@@ -126,7 +126,7 @@ body:has(dialog[open]) { overflow: hidden; }
   .authors { font-size: 14px; }
   .paper-meta { font-size: 14px; gap: 2px 10px; }
   .paper-links a { min-height: 44px; }
-  #experience { margin-top: 20px; }
+  #projects, #experience { margin-top: 20px; }
   .experience-row { grid-template-columns: 50px minmax(0, 1fr); gap: 17px; align-items: start; padding: 17px 0; }
   .institution-logo { padding: 0; padding-top: 5px; }
   .institution-logo img { max-width: 48px; max-height: 46px; }
