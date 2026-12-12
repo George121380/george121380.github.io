@@ -71,3 +71,13 @@ Source: the overlay video of real-hand run `live-20261202-122439` (8 random goal
 on the left half by the overlay renderer, are copied unchanged into the top-left corner, and an "x1" badge marks the
 bottom-left corner. Real time: no speed-up and no cuts. The coloured cube faces and the goal inset are the renderer's
 tracking overlay. The same clip, both views, is the top video of the OrcaHand repository (`docs/media/cube_hero.webp`).
+
+## TriMI demonstration loop
+
+`videos/trimi-preview.mp4` shows the existing TriMI platform used in the ongoing collaboration.
+The opening shot comes from the [TriMI team's cap unscrewing demonstration](https://trimi-hand.github.io/videos/demonstration-unscrew.mp4).
+The full 10-second shot is cropped to 800 × 450 at (310, 182) to keep the operator's fingers and bottle visible at thumbnail size.
+The closing hand render and RoMeLa credit come from [Mingzhang Zhu's TriMI preview](https://mingzhangzhu.org/assets/home/trimi-preview.mp4), from 9.25 seconds to the end.
+
+The silent H.264 loop runs at 640 × 360 and 24 fps with original timing and fast start.
+The embedded WebP poster is the first frame, saved at 480 × 270 in `images/my_papers/trimi-inline-poster.webp`.
