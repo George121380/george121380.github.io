@@ -58,6 +58,11 @@ project page of the USC CSCI 513 final project built on this hand (team of five;
 is served by GitHub Pages from the separate repository
 [George121380/cs513-orcahand](https://github.com/George121380/cs513-orcahand).
 
+## LiberAI internship dates (December 14, 2026)
+
+The LiberAI experience entry now reads “Apr – Aug 2026” instead of “Apr 2026 – Present”, at Peiqi's request: the
+internship ended in August 2026. The format matches the other finished entries on the page.
+
 ## Review and rollback
 
 The adjacent `homepage-design-review-20261103` directory contains a review page, the original HTML/CSS, the first design draft, and `academic-v2` through `academic-v5` snapshots of preceding academic designs. It is separate from website deployment files. To reopen it:
